@@ -50,6 +50,10 @@ seats toggle                                                 # switch without th
 
 ## macOS
 
+| Light | Dark |
+| --- | --- |
+| <img src="https://raw.githubusercontent.com/wiki/Manzozorry/claude-seats/images/macos-menu-light.png" width="420" alt="Seats menu, light appearance"> | <img src="https://raw.githubusercontent.com/wiki/Manzozorry/claude-seats/images/macos-menu-dark.png" width="420" alt="Seats menu, dark appearance"> |
+
 The menu-bar item shows the active account's name. When a limit is above the
 alert threshold, it turns red and changes icon.
 
@@ -60,6 +64,15 @@ alert threshold, it turns red and changes icon.
 | **+ Add account…** | Opens Terminal to log in with another account |
 | Limits | One block per account: the active one in full with reset times, the others compact. Click a block to switch |
 | **Refresh limits** | Fetch fresh numbers now |
+
+Hover over an account to see its email and **Log in again…**:
+
+<img src="https://raw.githubusercontent.com/wiki/Manzozorry/claude-seats/images/macos-submenu.png" width="460" alt="Account submenu with email and Log in again">
+
+When a limit passes the alert threshold, the menu-bar item turns red and gets a
+warning badge (see [Limits and Alerts](Limits-and-Alerts#alerts)).
+
+<sub>macOS previews are rendered from a mockup that follows the plugin's exact menu items. On a real Mac, macOS draws the menu natively.</sub>
 
 ---
 

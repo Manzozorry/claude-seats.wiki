@@ -53,7 +53,11 @@ These limits keep requests well within what Anthropic's usage endpoint allows.
 When a limit of the **active** account reaches the threshold (90% by default),
 Seats sends one notification:
 
-<img src="https://raw.githubusercontent.com/wiki/Manzozorry/claude-seats/images/alert.png" width="460" alt="Limit alert">
+| Omarchy | macOS |
+| --- | --- |
+| <img src="https://raw.githubusercontent.com/wiki/Manzozorry/claude-seats/images/alert.png" width="420" alt="Limit alert on Omarchy"> | <img src="https://raw.githubusercontent.com/wiki/Manzozorry/claude-seats/images/macos-alert.png" width="420" alt="Limit alert on macOS"> |
+
+<sub>The macOS image is rendered from the mockup. Clicking the notification on a Mac needs terminal-notifier.</sub>
 
 - If another saved account has **less** than the threshold used **in the same
   window**, the alert suggests it. Clicking the notification switches to it.

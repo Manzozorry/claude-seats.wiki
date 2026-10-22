@@ -41,9 +41,15 @@ active one is running low.
 
 ## Screenshots
 
+| macOS: menu bar | macOS: alert near a limit |
+| --- | --- |
+| <img src="https://raw.githubusercontent.com/wiki/Manzozorry/claude-seats/images/macos-menu-light.png" width="400" alt="Seats menu open in the macOS menu bar"> | <img src="https://raw.githubusercontent.com/wiki/Manzozorry/claude-seats/images/macos-alert.png" width="400" alt="macOS notification offering to switch accounts"> |
+
 | Omarchy: work account active | Omarchy: alert near a limit |
 | --- | --- |
 | <img src="https://raw.githubusercontent.com/wiki/Manzozorry/claude-seats/images/panel-work.png" width="400" alt="Panel with the work account active"> | <img src="https://raw.githubusercontent.com/wiki/Manzozorry/claude-seats/images/alert.png" width="400" alt="Limit alert"> |
+
+<sub>macOS previews are rendered from a mockup that follows the plugin's exact menu items. On a real Mac, macOS draws the menu natively.</sub>
 
 ## Get started
 

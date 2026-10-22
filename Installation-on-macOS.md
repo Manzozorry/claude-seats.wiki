@@ -4,6 +4,9 @@ On macOS, Seats runs as a menu-bar item through
 [SwiftBar](https://swiftbar.app), a free open-source menu-bar app. A single
 script installs everything.
 
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/Manzozorry/claude-seats/images/macos-menu-light.png" width="560" alt="Seats in the macOS menu bar"></p>
+<p align="center"><sub>Preview rendered from the mockup. On a real Mac, macOS draws the menu natively.</sub></p>
+
 > **Beta.** The macOS version has been tested with a simulated Keychain but
 > not yet on a real Mac. Please report anything that doesn't work as described
 > in an [issue](https://github.com/Manzozorry/claude-seats/issues).
