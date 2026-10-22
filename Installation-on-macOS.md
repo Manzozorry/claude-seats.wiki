@@ -6,7 +6,7 @@ script installs everything.
 
 > **Beta.** The macOS version has been tested with a simulated Keychain but
 > not yet on a real Mac. Please report anything that doesn't work as described
-> in an [issue](https://github.com/Manzozorry/omarchy-claude-account/issues).
+> in an [issue](https://github.com/Manzozorry/claude-account/issues).
 
 ## Requirements
 
@@ -21,8 +21,8 @@ script installs everything.
 ## 1. Run the installer
 
 ```bash
-git clone https://github.com/Manzozorry/omarchy-claude-account.git
-cd omarchy-claude-account
+git clone https://github.com/Manzozorry/claude-account.git
+cd claude-account
 ./macos/install.sh
 ```
 

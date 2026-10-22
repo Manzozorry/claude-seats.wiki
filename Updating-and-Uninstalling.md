@@ -11,7 +11,7 @@ omarchy plugin update zorry.claude-account
 **macOS**
 
 ```bash
-cd omarchy-claude-account   # or clone it again
+cd claude-account   # or clone it again
 git pull
 ./macos/install.sh
 ```

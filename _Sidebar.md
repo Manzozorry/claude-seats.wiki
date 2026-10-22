@@ -1,8 +1,8 @@
 ### [Claude Account](Home)
 
 **Install**
-- [On Omarchy](Installation-on-Omarchy)
 - [On macOS](Installation-on-macOS)
+- [On Linux](Installation-on-Linux)
 - [Getting Started](Getting-Started)
 
 **Use**
@@ -22,5 +22,5 @@
 - [Changelog](Changelog)
 
 ---
-[Repository](https://github.com/Manzozorry/omarchy-claude-account) ·
-[Issues](https://github.com/Manzozorry/omarchy-claude-account/issues)
+[Repository](https://github.com/Manzozorry/claude-account) ·
+[Issues](https://github.com/Manzozorry/claude-account/issues)

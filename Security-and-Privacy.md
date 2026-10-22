@@ -54,5 +54,5 @@ Logging in is done entirely by Claude Code itself (`claude auth login`).
 ## Reporting a vulnerability
 
 Please don't open a public issue. Use
-[GitHub's private vulnerability reporting](https://github.com/Manzozorry/omarchy-claude-account/security/advisories/new)
+[GitHub's private vulnerability reporting](https://github.com/Manzozorry/claude-account/security/advisories/new)
 instead.

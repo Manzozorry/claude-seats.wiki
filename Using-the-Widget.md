@@ -2,7 +2,7 @@
 
 ## Omarchy
 
-<img src="https://raw.githubusercontent.com/wiki/Manzozorry/omarchy-claude-account/images/panel-work.png" width="420" align="right" alt="The Claude Account panel">
+<img src="https://raw.githubusercontent.com/wiki/Manzozorry/claude-account/images/panel-work.png" width="420" align="right" alt="The Claude Account panel">
 
 Click the person icon on the bar to open the panel. From top to bottom:
 

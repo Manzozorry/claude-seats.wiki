@@ -53,7 +53,7 @@ These limits keep requests well within what Anthropic's usage endpoint allows.
 When a limit of the **active** account reaches the threshold (90% by default),
 Claude Account sends one notification:
 
-<img src="https://raw.githubusercontent.com/wiki/Manzozorry/omarchy-claude-account/images/alert.png" width="460" alt="Limit alert">
+<img src="https://raw.githubusercontent.com/wiki/Manzozorry/claude-account/images/alert.png" width="460" alt="Limit alert">
 
 - If another saved account has **less** than the threshold used **in the same
   window**, the alert suggests it. Clicking the notification switches to it.

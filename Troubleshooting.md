@@ -1,7 +1,7 @@
 # Troubleshooting
 
 Find the symptom below. If nothing here helps, please
-[open an issue](https://github.com/Manzozorry/omarchy-claude-account/issues/new)
+[open an issue](https://github.com/Manzozorry/claude-account/issues/new)
 and include the output of `claude-account list` and your platform. Remove
 email addresses if you prefer.
 

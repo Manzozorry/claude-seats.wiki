@@ -1,18 +1,18 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/Manzozorry/omarchy-claude-account/images/preview.png" alt="Claude Account on Omarchy" width="820">
+  <img src="https://raw.githubusercontent.com/wiki/Manzozorry/claude-account/images/preview.png" alt="Claude Account" width="820">
 </p>
 
 <h1 align="center">Claude Account</h1>
 
 <p align="center">
   <strong>Switch Claude Code between subscriptions in one click, and see every account's limits side by side.</strong><br>
-  For <a href="https://omarchy.org">Omarchy</a> (bar widget) and macOS (menu bar).
+  For macOS (menu bar) and Linux (<a href="https://omarchy.org">Omarchy</a> bar widget, or the CLI on any distribution).
 </p>
 
 <p align="center">
   <a href="Changelog"><img alt="Version" src="https://img.shields.io/badge/version-1.2.0-informational"></a>
-  <img alt="Platforms" src="https://img.shields.io/badge/platforms-Omarchy%20%7C%20macOS-lightgrey">
-  <a href="https://github.com/Manzozorry/omarchy-claude-account/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/badge/license-MIT-green"></a>
+  <img alt="Platforms" src="https://img.shields.io/badge/platforms-macOS%20%7C%20Linux-lightgrey">
+  <a href="https://github.com/Manzozorry/claude-account/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/badge/license-MIT-green"></a>
 </p>
 
 ---
@@ -36,21 +36,21 @@ active one is running low.
 | **Limits for every account** | Session (5-hour) and weekly usage for every account, with reset countdowns, so you can see which one has room left. |
 | **Alerts near a limit** | When the active account passes a threshold (90% by default), you get a notification suggesting an account with room. Click it to switch. |
 | **Built-in login** | Add or re-authenticate accounts from the widget. A terminal opens, runs `claude auth login`, and saves the result. |
-| **Native look** | On Omarchy it matches the built-in *Agents* widget and follows your theme. On macOS it is a standard menu-bar menu. |
+| **Native on each platform** | A standard menu-bar menu on macOS. On Omarchy, a bar widget that matches the built-in *Agents* panel and follows your theme. |
 | **Secure storage** | Logins never leave your machine: they are stored in owner-only files on Linux and in the Keychain on macOS. |
 
 ## Screenshots
 
 | Omarchy: work account active | Omarchy: alert near a limit |
 | --- | --- |
-| <img src="https://raw.githubusercontent.com/wiki/Manzozorry/omarchy-claude-account/images/panel-work.png" width="400" alt="Panel with the work account active"> | <img src="https://raw.githubusercontent.com/wiki/Manzozorry/omarchy-claude-account/images/alert.png" width="400" alt="Limit alert"> |
+| <img src="https://raw.githubusercontent.com/wiki/Manzozorry/claude-account/images/panel-work.png" width="400" alt="Panel with the work account active"> | <img src="https://raw.githubusercontent.com/wiki/Manzozorry/claude-account/images/alert.png" width="400" alt="Limit alert"> |
 
 ## Get started
 
 | | |
 | --- | --- |
-| 🐧 **Omarchy** | [Installation on Omarchy](Installation-on-Omarchy) |
 | 🍎 **macOS** | [Installation on macOS](Installation-on-macOS) |
+| 🐧 **Linux** | [Installation on Linux](Installation-on-Linux): Omarchy widget, or the CLI on any distribution |
 | 🚀 **After installing** | [Getting Started](Getting-Started): save your accounts |
 
 ## Documentation
@@ -75,9 +75,9 @@ active one is running low.
 
 | Platform | Interface | Credential store | Status |
 | --- | --- | --- | --- |
-| Omarchy (Arch Linux, Hyprland) | Bar widget (Quickshell) | `~/.local/share/claude-accounts/` (mode `0600`) | Stable |
-| macOS 12+ | SwiftBar menu-bar item | macOS Keychain | Beta: tested with a simulated Keychain, not yet on a real Mac |
-| Any Linux | `claude-account` CLI only | `~/.local/share/claude-accounts/` | Works, no GUI |
+| macOS 12+ | Menu-bar item (SwiftBar) | macOS Keychain | Beta: tested with a simulated Keychain, not yet on a real Mac |
+| Linux: Omarchy | Bar widget (Quickshell) | `~/.local/share/claude-accounts/` (mode `0600`) | Stable |
+| Linux: any distribution | `claude-account` CLI | `~/.local/share/claude-accounts/` (mode `0600`) | Stable, no GUI |
 
 ---
 
