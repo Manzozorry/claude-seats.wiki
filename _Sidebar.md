@@ -1,4 +1,4 @@
-### [Claude Account](Home)
+### [Seats](Home)
 
 **Install**
 - [On macOS](Installation-on-macOS)
@@ -22,5 +22,5 @@
 - [Changelog](Changelog)
 
 ---
-[Repository](https://github.com/Manzozorry/claude-account) ·
-[Issues](https://github.com/Manzozorry/claude-account/issues)
+[Repository](https://github.com/Manzozorry/claude-seats) ·
+[Issues](https://github.com/Manzozorry/claude-seats/issues)

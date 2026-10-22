@@ -2,7 +2,7 @@
 
 ## The limits shown
 
-Claude subscriptions have two usage windows. Claude Account shows both for
+Claude subscriptions have two usage windows. Seats shows both for
 every saved account:
 
 | Window | Meaning |
@@ -31,7 +31,7 @@ Each account's numbers carry a label showing how current they are:
 
 **Why idle accounts can go stale:** a login's access token is valid for a
 few hours. Claude Code renews the active account's token as you work, but
-nothing renews a saved account you aren't using. Claude Account deliberately
+nothing renews a saved account you aren't using. Seats deliberately
 doesn't renew it either: renewing replaces the stored refresh token, and doing
 that behind Claude Code's back could leave the saved login unusable.
 
@@ -51,9 +51,9 @@ These limits keep requests well within what Anthropic's usage endpoint allows.
 ## Alerts
 
 When a limit of the **active** account reaches the threshold (90% by default),
-Claude Account sends one notification:
+Seats sends one notification:
 
-<img src="https://raw.githubusercontent.com/wiki/Manzozorry/claude-account/images/alert.png" width="460" alt="Limit alert">
+<img src="https://raw.githubusercontent.com/wiki/Manzozorry/claude-seats/images/alert.png" width="460" alt="Limit alert">
 
 - If another saved account has **less** than the threshold used **in the same
   window**, the alert suggests it. Clicking the notification switches to it.

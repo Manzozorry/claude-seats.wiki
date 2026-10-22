@@ -1,12 +1,12 @@
 # Installation on macOS
 
-On macOS, Claude Account runs as a menu-bar item through
+On macOS, Seats runs as a menu-bar item through
 [SwiftBar](https://swiftbar.app), a free open-source menu-bar app. A single
 script installs everything.
 
 > **Beta.** The macOS version has been tested with a simulated Keychain but
 > not yet on a real Mac. Please report anything that doesn't work as described
-> in an [issue](https://github.com/Manzozorry/claude-account/issues).
+> in an [issue](https://github.com/Manzozorry/claude-seats/issues).
 
 ## Requirements
 
@@ -21,19 +21,19 @@ script installs everything.
 ## 1. Run the installer
 
 ```bash
-git clone https://github.com/Manzozorry/claude-account.git
-cd claude-account
+git clone https://github.com/Manzozorry/claude-seats.git
+cd claude-seats
 ./macos/install.sh
 ```
 
 The installer:
 
-1. copies the CLI to `~/.local/bin/claude-account`,
+1. copies the CLI to `~/.local/bin/seats`,
 2. installs SwiftBar with Homebrew if it is missing,
 3. sets SwiftBar's plugin folder to
    `~/Library/Application Support/SwiftBar/Plugins`, only if you haven't
    chosen one yet,
-4. installs the menu as `claude-account.5m.py` (it refreshes every five
+4. installs the menu as `seats.5m.py` (it refreshes every five
    minutes and after every action),
 5. reloads SwiftBar.
 
@@ -41,14 +41,23 @@ You can run it again at any time. It updates the installed files in place and
 keeps your saved accounts. Once it has finished you can delete the cloned
 folder.
 
-## 2. Allow Keychain access
+## 2. Keychain access
 
 On macOS, Claude Code keeps its login in the Keychain under
-**Claude Code-credentials**. The first time you switch accounts, macOS asks
-whether `security` may access that item.
+**Claude Code-credentials**, and Seats switches accounts by updating that item
+with macOS's built-in `security` tool. Claude Code itself is expected to use
+the same tool, in which case **no prompt appears**.
 
-Choose **Always Allow**. Switching works by updating this item, so if you deny
-access, switching fails.
+If macOS does ask whether `security` may access the item:
+
+- **Allow** grants access once. It is the most cautious choice, but you may be
+  asked again on later switches or limit checks.
+- **Always Allow** stops the prompts. It also lets any program running as your
+  user read that item through `security` without asking. Read
+  [Security and Privacy → macOS Keychain access](Security-and-Privacy#macos-keychain-access)
+  before choosing it.
+
+If you deny access, switching fails and the rest of your setup is unchanged.
 
 ## 3. Make the alert clickable *(optional)*
 

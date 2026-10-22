@@ -5,13 +5,13 @@
 **Omarchy**
 
 ```bash
-omarchy plugin update zorry.claude-account
+omarchy plugin update zorry.seats
 ```
 
 **macOS**
 
 ```bash
-cd claude-account   # or clone it again
+cd claude-seats   # or clone it again
 git pull
 ./macos/install.sh
 ```
@@ -26,14 +26,14 @@ remove them too (see the last step on each platform).
 ### Omarchy
 
 ```bash
-omarchy plugin remove zorry.claude-account
-rm -f ~/.local/bin/claude-account          # only if you linked the CLI
+omarchy plugin remove zorry.seats
+rm -f ~/.local/bin/seats          # only if you linked the CLI
 ```
 
 To also delete the saved accounts:
 
 ```bash
-rm -r ~/.local/share/claude-accounts
+rm -r ~/.local/share/seats
 ```
 
 ### macOS
@@ -41,20 +41,20 @@ rm -r ~/.local/share/claude-accounts
 First delete the saved accounts, which also removes their Keychain items:
 
 ```bash
-claude-account list                        # see the names
-claude-account forget work                 # repeat for each account
+seats list                        # see the names
+seats forget work                 # repeat for each account
 ```
 
 Then remove the program:
 
 ```bash
-rm -f ~/.local/bin/claude-account
-rm -f "$(defaults read com.ameba.SwiftBar PluginDirectory)/claude-account.5m.py"
-rm -rf ~/Library/Application\ Support/claude-accounts
+rm -f ~/.local/bin/seats
+rm -f "$(defaults read com.ameba.SwiftBar PluginDirectory)/seats.5m.py"
+rm -rf ~/Library/Application\ Support/Seats
 ```
 
 If you uninstalled before forgetting the accounts, open **Keychain Access**,
-search for `claude-account:` and delete those items.
+search for `Seats:` and delete those items.
 
 ### Your Claude Code login
 

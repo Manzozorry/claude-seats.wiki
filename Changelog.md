@@ -1,5 +1,34 @@
 # Changelog
 
+## 2.0.0 — 2026-10-22
+
+**Renamed: Claude Account is now Seats for Claude Code.**
+
+| | Before | Now |
+| --- | --- | --- |
+| Repository | `omarchy-claude-account` → `claude-account` | `claude-seats` (old URLs redirect) |
+| Command | `claude-account` | `seats` |
+| Omarchy plugin ID | `zorry.claude-account` | `zorry.seats` |
+| macOS menu | `claude-account.5m.py` | `seats.5m.py` |
+| Saved accounts (Linux) | `~/.local/share/claude-accounts/` | `~/.local/share/seats/` |
+| Saved accounts (macOS) | `…/Application Support/claude-accounts/`, Keychain *claude-account: &lt;name&gt;* | `…/Application Support/Seats/`, Keychain *Seats: &lt;name&gt;* |
+| macOS settings | `CLAUDE_ACCOUNT_*` | `SEATS_*` |
+
+Saved accounts **move over automatically** the first time `seats` runs, and
+Keychain items move the first time each account is used. Nothing needs
+re-authenticating. The macOS installer removes the old menu and command.
+
+**Security**
+- Account names are now limited to letters, digits, `.`, `_` and `-` (up to
+  32 characters). Names end up in terminal commands, SwiftBar actions and
+  Keychain service names, and previously a name containing quotes could
+  break out of them. Existing folders with other names are ignored.
+- The account name is now checked before anything else in `use` and
+  `forget`, so a name can never point outside the account folder.
+- The macOS docs no longer tell you to click **Always Allow** without
+  explaining the trade-off. See
+  [Security and Privacy](Security-and-Privacy#macos-keychain-access).
+
 ## 1.2.0 — 2026-10-22
 
 **Added**

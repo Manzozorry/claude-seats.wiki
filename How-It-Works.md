@@ -6,9 +6,9 @@
 flowchart LR
   subgraph UI[Interfaces]
     O[Omarchy bar widget<br><code>Panel.qml</code>]
-    M[macOS menu<br><code>claude-account.5m.py</code>]
+    M[macOS menu<br><code>seats.5m.py</code>]
   end
-  CLI[claude-account CLI]
+  CLI[seats CLI]
   subgraph Store[Saved accounts]
     S1[work]
     S2[private]
@@ -27,7 +27,7 @@ flowchart LR
 ```
 
 The interfaces contain no account logic of their own. Everything goes through
-the `claude-account` CLI, which is why the two platforms behave identically.
+the `seats` CLI, which is why the two platforms behave identically.
 
 ## What Claude Code stores
 
@@ -38,14 +38,14 @@ A Claude Code login consists of two parts:
 | **OAuth tokens**: access token, refresh token, expiry, plan | `~/.claude/.credentials.json` | Keychain item **Claude Code-credentials** |
 | **Account details**: account and organization IDs, email, organization name | `oauthAccount` in `~/.claude.json` | same |
 
-## What Claude Account stores
+## What Seats stores
 
 Each saved account is a copy of both parts:
 
 | | Linux | macOS |
 | --- | --- | --- |
-| Tokens | `~/.local/share/claude-accounts/<name>/credentials.json` | Keychain item **claude-account: &lt;name&gt;** |
-| Account details | `~/.local/share/claude-accounts/<name>/account.json` | `~/Library/Application Support/claude-accounts/<name>/account.json` |
+| Tokens | `~/.local/share/seats/<name>/credentials.json` | Keychain item **Seats: &lt;name&gt;** |
+| Account details | `~/.local/share/seats/<name>/account.json` | `~/Library/Application Support/Seats/<name>/account.json` |
 | Cached limits | `…/<name>/limits.json` | `…/<name>/limits.json` |
 
 The live login is matched to a saved account by **account ID + organization
@@ -56,7 +56,7 @@ ID**. This means the same person in two organizations counts as two accounts.
 ```mermaid
 sequenceDiagram
   participant U as You
-  participant C as claude-account
+  participant C as seats
   participant L as Live login
   participant S as Saved accounts
   U->>C: use private
@@ -93,10 +93,10 @@ Idle accounts are never renewed. See
 ## Repository layout
 
 ```
-claude-account               the CLI (Python 3, standard library only)
-Panel.qml                    Omarchy bar widget
-manifest.json                Omarchy plugin manifest
-macos/claude-account.5m.py   SwiftBar / xbar menu
-macos/install.sh             macOS installer
-docs/INSTALL.md              installation guide (mirrors this wiki)
+seats               the CLI (Python 3, standard library only)
+Panel.qml           Omarchy bar widget
+manifest.json       Omarchy plugin manifest
+macos/seats.5m.py   SwiftBar / xbar menu
+macos/install.sh    macOS installer
+docs/INSTALL.md     installation guide (mirrors this wiki)
 ```

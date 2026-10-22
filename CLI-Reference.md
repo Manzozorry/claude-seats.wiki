@@ -1,10 +1,10 @@
 # CLI Reference
 
-Both interfaces are built on a single command, `claude-account`. You can use
+Both interfaces are built on a single command, `seats`. You can use
 it directly in a terminal, in scripts, or from a key binding.
 
 ```
-claude-account <command> [arguments]
+seats <command> [arguments]
 ```
 
 ## Commands
@@ -14,7 +14,7 @@ Saves the current Claude Code login under `name`. Without a name, it asks for
 one. Saving under an existing name updates that account.
 
 ```bash
-claude-account save work
+seats save work
 ```
 
 ### `use <name>`
@@ -23,7 +23,7 @@ latest login back to its own copy (see
 [How It Works](How-It-Works#the-switching-sequence)).
 
 ```bash
-claude-account use private
+seats use private
 ```
 
 ### `toggle`
@@ -32,7 +32,7 @@ binding:
 
 ```lua
 -- ~/.config/hypr/bindings.lua (Omarchy)
-o.bind("SUPER + SHIFT + C", "Switch Claude account", "claude-account toggle")
+o.bind("SUPER + SHIFT + C", "Switch Claude account", "seats toggle")
 ```
 
 ### `login [name]`
@@ -45,7 +45,7 @@ cancelled, the previous account is restored.
 Lists the saved accounts. `*` marks the active one.
 
 ```
-$ claude-account list
+$ seats list
   private      you@example.com  (you@example.com's Organization, claude_pro)
 * work         you@company.com  (Acme Inc, claude_team)
 ```

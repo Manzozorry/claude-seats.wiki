@@ -2,7 +2,7 @@
 
 ## Omarchy
 
-<img src="https://raw.githubusercontent.com/wiki/Manzozorry/claude-account/images/panel-work.png" width="420" align="right" alt="The Claude Account panel">
+<img src="https://raw.githubusercontent.com/wiki/Manzozorry/claude-seats/images/panel-work.png" width="420" align="right" alt="The Seats panel">
 
 Click the person icon on the bar to open the panel. From top to bottom:
 
@@ -44,8 +44,8 @@ The bar icon is highlighted when any of the active account's limits is above the
 The panel can be opened from scripts or key bindings:
 
 ```bash
-qs ipc -c /usr/share/omarchy/shell call zorry.claude-account toggle   # or open / close
-claude-account toggle                                                 # switch without the panel
+qs ipc -c /usr/share/omarchy/shell call zorry.seats toggle   # or open / close
+seats toggle                                                 # switch without the panel
 ```
 
 ## macOS

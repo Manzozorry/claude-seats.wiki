@@ -2,7 +2,7 @@
 
 ### Does this get around Claude's usage limits?
 No. Each subscription keeps its own limits, exactly as if you logged in and out
-by hand. Claude Account only makes switching and comparing faster. Using
+by hand. Seats only makes switching and comparing faster. Using
 several accounts must comply with Anthropic's terms and your employer's
 policies, and some organizations don't allow their seats to be used for
 personal work, or the other way round.
@@ -29,7 +29,7 @@ instant and doesn't require logging in again.
 
 ### Why shouldn't I use `/logout`?
 `/logout` can revoke the login on Anthropic's side, which also invalidates the
-copy Claude Account saved. To change accounts, switch. To fix a broken login,
+copy Seats saved. To change accounts, switch. To fix a broken login,
 use **Log in again**.
 
 ### How many accounts can I save?
@@ -42,7 +42,7 @@ Enterprise), which use OAuth tokens. API-key setups can already switch with
 the `ANTHROPIC_API_KEY` environment variable.
 
 ### Does it work on other Linux desktops?
-The `claude-account` CLI works on any Linux distribution. The graphical widget
+The `seats` CLI works on any Linux distribution. The graphical widget
 requires Omarchy's shell. Contributions for other bars (Waybar, for example)
 are welcome.
 

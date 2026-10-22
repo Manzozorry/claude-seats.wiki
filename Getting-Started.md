@@ -12,7 +12,7 @@ because it becomes the button label.
 You can also do this from a terminal:
 
 ```bash
-claude-account save work
+seats save work
 ```
 
 ## Step 2: Add your other account
@@ -29,7 +29,7 @@ Choose **+ Add** (Omarchy) or **+ Add account…** (macOS). A terminal opens and
 > account you have already saved, sign out of claude.ai first, or copy the
 > login link into a private window.
 >
-> If you do log in with an account that's already saved, Claude Account
+> If you do log in with an account that's already saved, Seats
 > notices. It keeps that account's fresh tokens and switches back to the
 > account you were using, so nothing is overwritten.
 
